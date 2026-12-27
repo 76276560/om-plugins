@@ -1,0 +1,1406 @@
+{
+  "schemaVersion": 1,
+  "name": "OpenManager 国内镜像仓库",
+  "description": "OpenManager 官方插件的国内镜像索引：插件包、安装脚本与工具清单都指向国内可访问的地址。",
+  "homepage": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/",
+  "items": [
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.run-python",
+      "name": "Python Runner",
+      "version": "1.5.0",
+      "author": "uamo11",
+      "description": "Run .py scripts directly from OpenManager files. Uses the real Python of the Pip (uv) plugin when it is installed, with all its packages; without it, the built-in PocketPy (om-py, ~470 KB), or your own Python from the system or Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/run-python-1.5.0.omplugin",
+      "sha256": "26d61405b091905b0d14fca4ec8487d3a3f1695b4bf79b5e6e3359e2084f9622",
+      "sizeBytes": 16381,
+      "permissions": [
+        "terminal.exec",
+        "file.read"
+      ],
+      "tags": [
+        "plugin",
+        "run-python"
+      ],
+      "category": "Scripting",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/run-python/icon.png?v=87c27095",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/run-python/screenshots/run-1-choose.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/run-python/screenshots/run-2-output.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/run-python/screenshots/run-3-settings.png"
+      ],
+      "settings": [
+        {
+          "key": "engine",
+          "title": "Python engine",
+          "type": "select",
+          "defaultValue": "auto",
+          "options": [
+            "auto",
+            "embedded",
+            "system"
+          ],
+          "description": "auto uses the Python of the Pip (uv) plugin, the system or Termux, and otherwise the built-in PocketPy (om-py)."
+        },
+        {
+          "key": "python_bin",
+          "title": "Python binary path",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Optional custom path (e.g. /data/data/com.termux/files/usr/bin/python3). Leave empty for auto-detection."
+        },
+        {
+          "key": "unbuffered",
+          "title": "Unbuffered output (-u)",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "Print script output immediately without buffering."
+        },
+        {
+          "key": "use_root",
+          "title": "Run as root (Termux)",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "Launch the terminal session with su so OpenManager can execute Termux python3."
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Ejecuta scripts .py directamente desde los archivos de OpenManager. Usa el Python de verdad del plugin Pip (uv) si está instalado, con todos sus paquetes; si no, el PocketPy integrado (om-py, ~470 KB) o tu propio Python del sistema o de Termux."
+        },
+        "zh-CN": {
+          "description": "直接在 OpenManager 的文件列表中运行 .py 脚本。如果已安装 Pip (uv) 插件，则使用其真正的 Python 及全部软件包；否则使用内置的 PocketPy（om-py，约 470 KB），或系统、Termux 中您自己的 Python。"
+        },
+        "ru": {
+          "description": "Запускает скрипты .py прямо из файлов OpenManager. Использует настоящий Python плагина Pip (uv) со всеми пакетами, если он установлен; иначе — встроенный PocketPy (om-py, ~470 КБ) или ваш Python из системы либо Termux."
+        },
+        "pt-BR": {
+          "description": "Executa scripts .py direto dos arquivos do OpenManager. Usa o Python de verdade do plugin Pip (uv) quando está instalado, com todos os pacotes; sem ele, o PocketPy integrado (om-py, ~470 KB) ou o seu próprio Python do sistema ou do Termux."
+        },
+        "id": {
+          "description": "Menjalankan skrip .py langsung dari berkas OpenManager. Memakai Python asli dari plugin Pip (uv) jika terpasang, lengkap dengan semua paketnya; jika tidak, PocketPy bawaan (om-py, ~470 KB) atau Python Anda sendiri dari sistem atau Termux."
+        },
+        "vi": {
+          "description": "Chạy tập lệnh .py ngay từ danh sách tệp của OpenManager. Dùng Python thật của plugin Pip (uv) khi đã cài, cùng mọi gói của nó; nếu không, dùng PocketPy tích hợp (om-py, ~470 KB) hoặc Python của bạn trong hệ thống hay Termux."
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.text-translator",
+      "name": "Text Translator",
+      "version": "1.4.0",
+      "author": "uamo11",
+      "description": "Translate the selected text right inside OpenManager's text editor, in 11 languages. Free and without a key, or with your own service from the settings (OpenManager 3.6.23 or later): DeepL, Google Cloud, Microsoft, LibreTranslate, or any OpenAI-compatible API such as Ollama.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/text-translator-1.4.0.omplugin",
+      "sha256": "f682c400335473ababfcb2a9e2b74c58292ee95bc88e1ed841572a856a65d441",
+      "sizeBytes": 18438,
+      "permissions": [
+        "network.https",
+        "editor.selection"
+      ],
+      "tags": [
+        "plugin",
+        "text-translator"
+      ],
+      "category": "Editor",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/text-translator/icon.png?v=71bd6e81",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/text-translator/screenshots/translate-1-select.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/text-translator/screenshots/translate-2-result.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/text-translator/screenshots/translate-3-own-api.png"
+      ],
+      "settings": [
+        {
+          "key": "default_lang",
+          "title": "Default target language",
+          "type": "select",
+          "defaultValue": "en",
+          "options": [
+            "es",
+            "en",
+            "zh-CN",
+            "ru",
+            "id",
+            "pt",
+            "vi",
+            "ja",
+            "ko",
+            "fr",
+            "de"
+          ],
+          "description": "Language chosen when opening the translation dialog."
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Traduce el texto seleccionado sin salir del editor de OpenManager, en 11 idiomas. Gratis y sin clave, o con tu propio servicio desde los ajustes: DeepL, Google Cloud, Microsoft, LibreTranslate o cualquier API compatible con OpenAI, como Ollama."
+        },
+        "zh-CN": {
+          "description": "在 OpenManager 文本编辑器中直接翻译所选文本，支持 11 种语言。免费且无需密钥，也可在设置中使用您自己的服务：DeepL、Google Cloud、Microsoft、LibreTranslate，或任何兼容 OpenAI 的 API（如 Ollama）。"
+        },
+        "ru": {
+          "description": "Переводит выделенный текст прямо в редакторе OpenManager, 11 языков. Бесплатно и без ключа или через ваш сервис из настроек: DeepL, Google Cloud, Microsoft, LibreTranslate либо любой API, совместимый с OpenAI, например Ollama."
+        },
+        "pt-BR": {
+          "description": "Traduz o texto selecionado sem sair do editor do OpenManager, em 11 idiomas. Grátis e sem chave, ou com o seu próprio serviço nas configurações: DeepL, Google Cloud, Microsoft, LibreTranslate ou qualquer API compatível com a OpenAI, como o Ollama."
+        },
+        "id": {
+          "description": "Menerjemahkan teks yang dipilih langsung di editor OpenManager, dalam 11 bahasa. Gratis tanpa kunci, atau dengan layanan Anda sendiri dari pengaturan: DeepL, Google Cloud, Microsoft, LibreTranslate, atau API apa pun yang kompatibel dengan OpenAI seperti Ollama."
+        },
+        "vi": {
+          "description": "Dịch văn bản đã chọn ngay trong trình soạn thảo của OpenManager, với 11 ngôn ngữ. Miễn phí, không cần khóa, hoặc dùng dịch vụ của riêng bạn trong phần cài đặt: DeepL, Google Cloud, Microsoft, LibreTranslate hay bất kỳ API nào tương thích OpenAI như Ollama."
+        }
+      }
+    },
+    {
+      "format": "omtheme",
+      "id": "org.openmanager.theme.cyber-emerald",
+      "name": "Cyber Emerald",
+      "version": "1.2.0",
+      "author": "uamo11",
+      "description": "Deep obsidian surfaces with emerald accents and custom terminal, drawer, toolbar, and bottom-bar icons",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/cyber-emerald-1.2.0.omtheme",
+      "sha256": "ddb4fa00ceff3e86483eb7ba9ce96d2e2a3795807b9194f5397249d0e603ec63",
+      "sizeBytes": 22445,
+      "permissions": [],
+      "tags": [
+        "theme",
+        "dark"
+      ],
+      "category": "Themes",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/themes/cyber-emerald/icon.png?v=3b045067",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/themes/cyber-emerald/screenshots/emerald-1-drawer.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/themes/cyber-emerald/screenshots/emerald-2-terminal.png"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.antigravity",
+      "name": "Antigravity",
+      "version": "1.0.1",
+      "author": "uamo11",
+      "description": "Google's Antigravity CLI (agy), an AI agent that works in the folder you choose. It is the official program for Android, run directly by the phone. You sign in with your own Google account the first time. No root and no Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/antigravity-1.0.1.omplugin",
+      "sha256": "d5a2304203fa1b5ba63511e502fa6d8146fdb3695b6c14acccfbf2e2fd3ef788",
+      "sizeBytes": 30848,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "antigravity"
+      ],
+      "category": "AI",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/antigravity/icon.png?v=c40403e8",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/antigravity/screenshots/antigravity-1-start.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/antigravity/screenshots/antigravity-2-settings.png"
+      ],
+      "settings": [
+        {
+          "key": "start_dir",
+          "title": "Folder",
+          "type": "folder",
+          "defaultValue": "",
+          "description": "Where it opens. Empty: the folder open in the active panel."
+        },
+        {
+          "key": "model",
+          "title": "Model",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Empty: the one the program chooses.",
+          "optionsCommand": "agy models"
+        },
+        {
+          "key": "continue_last",
+          "title": "Continue the last session",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "Opens the last conversation instead of a new one."
+        },
+        {
+          "key": "auto_approve",
+          "title": "Do not ask before each action",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "It can change and delete files of this phone on its own."
+        },
+        {
+          "key": "extra_args",
+          "title": "Extra options",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Added to the command, as in a terminal."
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Antigravity CLI de Google (agy), un agente de IA que trabaja en la carpeta que elijas. Es el programa oficial para Android y lo ejecuta directamente el teléfono. La primera vez inicias sesión con tu cuenta de Google. Sin root y sin Termux."
+        },
+        "zh-CN": {
+          "description": "Google 的 Antigravity CLI（agy），在所选文件夹中工作的 AI 助手。这是官方 Android 版程序，由手机直接运行。首次使用时登录您自己的 Google 账号。无需 root，无需 Termux。"
+        },
+        "ru": {
+          "description": "Antigravity CLI от Google (agy) — ИИ-агент, работающий в выбранной папке. Это официальная программа для Android, её запускает сам телефон. При первом запуске нужно войти в свой аккаунт Google. Без root и Termux."
+        },
+        "pt-BR": {
+          "description": "Antigravity CLI do Google (agy), um agente de IA que trabalha na pasta que você escolher. É o programa oficial para Android, executado diretamente pelo celular. Na primeira vez você entra com a sua conta Google. Sem root e sem Termux."
+        },
+        "id": {
+          "description": "Antigravity CLI dari Google (agy), agen AI yang bekerja di folder pilihan Anda. Ini program resmi untuk Android dan dijalankan langsung oleh ponsel. Pertama kali Anda masuk dengan akun Google sendiri. Tanpa root dan tanpa Termux."
+        },
+        "vi": {
+          "description": "Antigravity CLI của Google (agy), trợ lý AI làm việc trong thư mục bạn chọn. Đây là chương trình chính thức cho Android, do điện thoại chạy trực tiếp. Lần đầu bạn đăng nhập bằng tài khoản Google của mình. Không cần root hay Termux."
+        }
+      },
+      "abis": [
+        "arm64-v8a"
+      ],
+      "runtime": "android",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 88989315,
+          "installedBytes": 288102928
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.claude-code",
+      "name": "Claude Code",
+      "version": "1.0.1",
+      "author": "uamo11",
+      "description": "Anthropic's Claude Code in the terminal of OpenManager: it understands, edits and runs the project in the folder you choose. Installed with its official installer. You sign in with your own Claude account or API key the first time. No root and no Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/claude-code-1.0.1.omplugin",
+      "sha256": "16bf91bc7a048e65e71a2e9fc9833e24032367caeb5e47ab369ae715dcaa9fdb",
+      "sizeBytes": 4394,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "claude-code"
+      ],
+      "category": "AI",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/claude-code/icon.png?v=20fce27d",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/claude-code/screenshots/claude-1-start.png"
+      ],
+      "settings": [
+        {
+          "key": "start_dir",
+          "title": "Folder",
+          "type": "folder",
+          "defaultValue": "",
+          "description": "Where it opens. Empty: the folder open in the active panel."
+        },
+        {
+          "key": "model",
+          "title": "Model",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Empty: the one the program chooses.",
+          "optionsCommand": "printf '%s\\n' fable opus sonnet haiku"
+        },
+        {
+          "key": "continue_last",
+          "title": "Continue the last session",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "Opens the last conversation instead of a new one."
+        },
+        {
+          "key": "auto_approve",
+          "title": "Do not ask before each action",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "It can change and delete files of this phone on its own."
+        },
+        {
+          "key": "extra_args",
+          "title": "Extra options",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Added to the command, as in a terminal."
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Claude Code de Anthropic en la terminal de OpenManager: entiende, edita y ejecuta el proyecto de la carpeta que elijas. Se instala con su instalador oficial. La primera vez inicias sesión con tu cuenta de Claude o tu clave de API. Sin root y sin Termux."
+        },
+        "zh-CN": {
+          "description": "Anthropic 的 Claude Code，在 OpenManager 终端中运行：理解、编辑并运行所选文件夹中的项目。使用官方安装程序安装。首次使用时登录您自己的 Claude 账号或使用 API 密钥。无需 root，无需 Termux。"
+        },
+        "ru": {
+          "description": "Claude Code от Anthropic в терминале OpenManager: понимает, редактирует и запускает проект выбранной папки. Устанавливается официальным установщиком. При первом запуске нужен ваш аккаунт Claude или ключ API. Без root и Termux."
+        },
+        "pt-BR": {
+          "description": "Claude Code da Anthropic no terminal do OpenManager: entende, edita e executa o projeto da pasta que você escolher. Instalado com o instalador oficial. Na primeira vez você entra com a sua conta Claude ou chave de API. Sem root e sem Termux."
+        },
+        "id": {
+          "description": "Claude Code dari Anthropic di terminal OpenManager: memahami, mengedit, dan menjalankan proyek di folder pilihan Anda. Dipasang dengan pemasang resminya. Pertama kali Anda masuk dengan akun Claude atau kunci API sendiri. Tanpa root dan tanpa Termux."
+        },
+        "vi": {
+          "description": "Claude Code của Anthropic trong terminal OpenManager: hiểu, chỉnh sửa và chạy dự án trong thư mục bạn chọn. Cài bằng trình cài đặt chính thức. Lần đầu bạn đăng nhập bằng tài khoản Claude hoặc khóa API của mình. Không cần root hay Termux."
+        }
+      },
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 133417941,
+          "installedBytes": 352870214
+        },
+        "x86_64": {
+          "downloadBytes": 134417135,
+          "installedBytes": 325763807
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.cloud",
+      "name": "Cloud Drives (rclone)",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Your cloud drives as one more storage of OpenManager: browse, open, copy and move files without downloading everything. Dropbox, OneDrive, MEGA, pCloud, Box, Yandex Disk and the more than 70 services of rclone. Google Drive needs an own Google client ID, free but with several steps. You sign in on the website of each service; the access stays on this phone and is deleted with the plugin.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/cloud-1.0.0.omplugin",
+      "sha256": "1e5d923376ab5ef865dbf86775b862f94c6bd7299cf7dbc15de2ac5bf5476fce",
+      "sizeBytes": 11130,
+      "permissions": [
+        "terminal.exec",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "cloud"
+      ],
+      "category": "Network",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/cloud/icon.png?v=3f099d89",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/cloud/screenshots/cloud-1-services.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/cloud/screenshots/cloud-2-files.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Tus nubes como un almacenamiento más de OpenManager: explora, abre, copia y mueve archivos sin descargarlo todo. Dropbox, OneDrive, MEGA, pCloud, Box, Yandex Disk y los más de 70 servicios de rclone. Google Drive necesita un ID de cliente de Google propio, gratis pero con varios pasos. Inicias sesión en la web de cada servicio; el acceso se queda en este teléfono y se borra con el plugin."
+        },
+        "zh-CN": {
+          "description": "将云盘作为 OpenManager 的存储使用：无需全部下载即可浏览、打开、复制和移动文件。支持 Dropbox、OneDrive、MEGA、pCloud、Box、Yandex Disk 以及 rclone 的 70 多种服务。Google Drive 需要您自己的 Google 客户端 ID，免费但步骤较多。在各服务的网站上登录；访问权限仅保存在本机，并随插件一起删除。"
+        },
+        "ru": {
+          "description": "Ваши облака как ещё одно хранилище OpenManager: просматривайте, открывайте, копируйте и перемещайте файлы, не загружая всё. Dropbox, OneDrive, MEGA, pCloud, Box, Яндекс Диск и более 70 сервисов rclone. Для Google Drive нужен собственный идентификатор клиента Google — бесплатно, но в несколько шагов. Вход выполняется на сайте сервиса; доступ хранится на этом телефоне и удаляется вместе с плагином."
+        },
+        "pt-BR": {
+          "description": "Suas nuvens como mais um armazenamento do OpenManager: navegue, abra, copie e mova arquivos sem baixar tudo. Dropbox, OneDrive, MEGA, pCloud, Box, Yandex Disk e os mais de 70 serviços do rclone. O Google Drive precisa de um ID de cliente do Google próprio, grátis mas com vários passos. Você entra no site de cada serviço; o acesso fica neste telefone e é apagado com o plugin."
+        },
+        "id": {
+          "description": "Cloud Anda sebagai penyimpanan tambahan OpenManager: jelajahi, buka, salin, dan pindahkan file tanpa mengunduh semuanya. Dropbox, OneDrive, MEGA, pCloud, Box, Yandex Disk, dan lebih dari 70 layanan rclone. Google Drive memerlukan ID klien Google sendiri, gratis tetapi dengan beberapa langkah. Anda masuk di situs tiap layanan; akses tersimpan di ponsel ini dan dihapus bersama plugin."
+        },
+        "vi": {
+          "description": "Các đám mây của bạn như một bộ nhớ nữa trong OpenManager: duyệt, mở, sao chép và di chuyển tệp mà không cần tải hết. Dropbox, OneDrive, MEGA, pCloud, Box, Yandex Disk và hơn 70 dịch vụ của rclone. Google Drive cần ID khách Google riêng, miễn phí nhưng qua vài bước. Bạn đăng nhập trên trang của từng dịch vụ; quyền truy cập chỉ lưu trên điện thoại này và bị xóa cùng plugin."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 39928874,
+          "installedBytes": 112322400
+        },
+        "x86_64": {
+          "downloadBytes": 43133632,
+          "installedBytes": 120057373
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.documents",
+      "name": "Document Converter",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Converts documents on the phone, without sending them anywhere: old and new Word files (.doc, .docx), ODT and RTF to PDF, DOCX, ODT, web page or text; Excel sheets (.xls, .xlsx) and ODS to PDF, XLSX, ODS or CSV. Long press the file to choose. The light engine is AbiWord and Gnumeric; LibreOffice, optional and much bigger, keeps complex designs better and also does PowerPoint.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/documents-1.0.0.omplugin",
+      "sha256": "4d0baec76f4ab8d4e5ad60a3ca45612ccfee5e245fe89b2f79368c8d534a5421",
+      "sizeBytes": 55032,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "documents"
+      ],
+      "category": "Documents",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/documents/icon.png?v=42940706",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/documents/screenshots/documents-1-menu.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/documents/screenshots/documents-2-formats.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/documents/screenshots/documents-3-result.png"
+      ],
+      "settings": [
+        {
+          "key": "engine",
+          "title": "Engine",
+          "type": "select",
+          "defaultValue": "light",
+          "options": [
+            "light",
+            "libreoffice"
+          ],
+          "description": "LibreOffice downloads about 390 MB and takes up 1 GB. It keeps complex documents better and is needed for presentations.",
+          "reinstall": true
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Convierte documentos en el teléfono, sin enviarlos a ningún sitio: Word antiguo y nuevo (.doc, .docx), ODT y RTF a PDF, DOCX, ODT, página web o texto; hojas de Excel (.xls, .xlsx) y ODS a PDF, XLSX, ODS o CSV. Mantén pulsado el archivo para elegir. El motor ligero es AbiWord y Gnumeric; LibreOffice, opcional y mucho más grande, respeta mejor los diseños complejos y también hace PowerPoint."
+        },
+        "zh-CN": {
+          "description": "在手机上转换文档，不会上传：新旧 Word 文件（.doc、.docx）、ODT 和 RTF 可转为 PDF、DOCX、ODT、网页或文本；Excel 表格（.xls、.xlsx）和 ODS 可转为 PDF、XLSX、ODS 或 CSV。长按文件即可选择。轻量引擎为 AbiWord 和 Gnumeric；可选的 LibreOffice 体积大得多，但能更好地保留复杂排版，并支持 PowerPoint。"
+        },
+        "ru": {
+          "description": "Преобразует документы на телефоне, никуда их не отправляя: старые и новые файлы Word (.doc, .docx), ODT и RTF — в PDF, DOCX, ODT, веб-страницу или текст; таблицы Excel (.xls, .xlsx) и ODS — в PDF, XLSX, ODS или CSV. Удерживайте файл, чтобы выбрать. Лёгкий движок — AbiWord и Gnumeric; LibreOffice, необязательный и гораздо больший, лучше сохраняет сложное оформление и работает с PowerPoint."
+        },
+        "pt-BR": {
+          "description": "Converte documentos no telefone, sem enviá-los a lugar nenhum: Word antigo e novo (.doc, .docx), ODT e RTF para PDF, DOCX, ODT, página web ou texto; planilhas do Excel (.xls, .xlsx) e ODS para PDF, XLSX, ODS ou CSV. Mantenha o arquivo pressionado para escolher. O motor leve é AbiWord e Gnumeric; o LibreOffice, opcional e bem maior, preserva melhor layouts complexos e também faz PowerPoint."
+        },
+        "id": {
+          "description": "Mengonversi dokumen di ponsel tanpa mengirimnya ke mana pun: Word lama dan baru (.doc, .docx), ODT dan RTF ke PDF, DOCX, ODT, halaman web, atau teks; lembar Excel (.xls, .xlsx) dan ODS ke PDF, XLSX, ODS, atau CSV. Tekan lama file untuk memilih. Mesin ringannya AbiWord dan Gnumeric; LibreOffice, opsional dan jauh lebih besar, lebih menjaga tata letak rumit dan juga mendukung PowerPoint."
+        },
+        "vi": {
+          "description": "Chuyển đổi tài liệu ngay trên điện thoại, không gửi đi đâu: Word cũ và mới (.doc, .docx), ODT và RTF sang PDF, DOCX, ODT, trang web hoặc văn bản; bảng tính Excel (.xls, .xlsx) và ODS sang PDF, XLSX, ODS hoặc CSV. Nhấn giữ tệp để chọn. Bộ máy nhẹ là AbiWord và Gnumeric; LibreOffice, tùy chọn và lớn hơn nhiều, giữ bố cục phức tạp tốt hơn và hỗ trợ cả PowerPoint."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 53257128,
+          "installedBytes": 151700351
+        },
+        "x86_64": {
+          "downloadBytes": 54333614,
+          "installedBytes": 142062782
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.ffmpeg",
+      "name": "FFmpeg · Video and Sound",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Converts, compresses and cuts videos and sound on the phone, with FFmpeg. Long press the file: change it to MP4, MKV, WebM, GIF, MP3, M4A, OGG, FLAC or WAV (also to take the sound out of a video), make it smaller to share it, or keep only a part, without losing quality. The original is never touched. The ffmpeg and ffprobe commands stay in the terminal too.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/ffmpeg-1.0.0.omplugin",
+      "sha256": "82ac1c55e265e4d0f6d3fa25c9f8d04724d496b0cadf9909b76236b2be216761",
+      "sizeBytes": 51803,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "ffmpeg"
+      ],
+      "category": "Media",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ffmpeg/icon.png?v=eeafab5f",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ffmpeg/screenshots/ffmpeg-1-menu.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ffmpeg/screenshots/ffmpeg-2-smaller.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Convierte, comprime y corta vídeos y sonido en el teléfono, con FFmpeg. Mantén pulsado el archivo: pásalo a MP4, MKV, WebM, GIF, MP3, M4A, OGG, FLAC o WAV (también para sacar el sonido de un vídeo), hazlo más pequeño para compartirlo o quédate solo con una parte, sin perder calidad. El original nunca se toca. Los comandos ffmpeg y ffprobe quedan también en la terminal."
+        },
+        "zh-CN": {
+          "description": "使用 FFmpeg 在手机上转换、压缩和剪辑视频与音频。长按文件：转为 MP4、MKV、WebM、GIF、MP3、M4A、OGG、FLAC 或 WAV（也可从视频中提取声音），压缩以便分享，或无损保留其中一段。绝不改动原文件。终端中也可使用 ffmpeg 和 ffprobe 命令。"
+        },
+        "ru": {
+          "description": "Преобразует, сжимает и обрезает видео и звук на телефоне с помощью FFmpeg. Удерживайте файл: переведите его в MP4, MKV, WebM, GIF, MP3, M4A, OGG, FLAC или WAV (в том числе чтобы извлечь звук из видео), уменьшите для отправки или оставьте только часть без потери качества. Оригинал никогда не меняется. Команды ffmpeg и ffprobe доступны и в терминале."
+        },
+        "pt-BR": {
+          "description": "Converte, comprime e corta vídeos e som no telefone, com o FFmpeg. Mantenha o arquivo pressionado: passe-o para MP4, MKV, WebM, GIF, MP3, M4A, OGG, FLAC ou WAV (também para tirar o som de um vídeo), deixe-o menor para compartilhar ou fique só com uma parte, sem perder qualidade. O original nunca é alterado. Os comandos ffmpeg e ffprobe também ficam no terminal."
+        },
+        "id": {
+          "description": "Mengonversi, mengompres, dan memotong video serta audio di ponsel dengan FFmpeg. Tekan lama file: ubah ke MP4, MKV, WebM, GIF, MP3, M4A, OGG, FLAC, atau WAV (juga untuk mengambil suara dari video), perkecil agar mudah dibagikan, atau simpan sebagian saja tanpa menurunkan kualitas. File asli tidak pernah diubah. Perintah ffmpeg dan ffprobe juga tersedia di terminal."
+        },
+        "vi": {
+          "description": "Chuyển đổi, nén và cắt video, âm thanh ngay trên điện thoại bằng FFmpeg. Nhấn giữ tệp: chuyển sang MP4, MKV, WebM, GIF, MP3, M4A, OGG, FLAC hoặc WAV (cũng để tách âm thanh khỏi video), thu nhỏ để chia sẻ, hoặc chỉ giữ một đoạn mà không giảm chất lượng. Không bao giờ sửa tệp gốc. Lệnh ffmpeg và ffprobe cũng có trong terminal."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 51957671,
+          "installedBytes": 113657032
+        },
+        "x86_64": {
+          "downloadBytes": 55595481,
+          "installedBytes": 137610132
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.il2cpp-dumper",
+      "name": "Il2Cpp Dumper (Rodroid)",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "The classes, fields and methods of a game made with Unity (Il2Cpp), with the address of each one. Long press its .apk, .xapk, .apks or .apkm and it finds what it needs, also in split apps; or a libil2cpp.so or global-metadata.dat, on its own or with the other one that you choose. It leaves a folder with dump.cs, which opens in the editor, and if you want also script.json, il2cpp.h and the DLLs for Ghidra, IDA or dnSpy. The games with an encrypted class list cannot be read.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/il2cpp-dumper-1.0.0.omplugin",
+      "sha256": "75770ffdc2160bfd3f6c84ee9d757c1dbd4eb72de104857d6699cfd211a29884",
+      "sizeBytes": 14079,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "il2cpp-dumper"
+      ],
+      "category": "Reverse engineering",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/il2cpp-dumper/icon.png?v=12812809",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/il2cpp-dumper/screenshots/il2cpp-1-menu.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/il2cpp-dumper/screenshots/il2cpp-2-options.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/il2cpp-dumper/screenshots/il2cpp-3-dump.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Las clases, campos y métodos de un juego hecho con Unity (Il2Cpp), con la dirección de cada uno. Mantén pulsado su .apk, .xapk, .apks o .apkm y encuentra lo que necesita, también en apps divididas; o un libil2cpp.so o global-metadata.dat, solo o con el otro que tú elijas. Deja una carpeta con dump.cs, que se abre en el editor, y si quieres también script.json, il2cpp.h y las DLL para Ghidra, IDA o dnSpy. Los juegos con la lista de clases cifrada no se pueden leer."
+        },
+        "zh-CN": {
+          "description": "显示用 Unity (Il2Cpp) 制作的游戏的类、字段和方法，以及各自的地址。长按 .apk、.xapk、.apks 或 .apkm，即可自动找到所需文件（也支持拆分应用）；也可长按 libil2cpp.so 或 global-metadata.dat，另一个文件会自动查找或由您选择。生成的文件夹包含可在编辑器中打开的 dump.cs，还可选择生成 script.json、il2cpp.h 以及用于 Ghidra、IDA 或 dnSpy 的 DLL。类列表已加密的游戏无法读取。"
+        },
+        "ru": {
+          "description": "Классы, поля и методы игры, сделанной на Unity (Il2Cpp), с адресом каждого. Удерживайте .apk, .xapk, .apks или .apkm, и плагин сам найдёт всё нужное, в том числе в разделённых приложениях; или libil2cpp.so либо global-metadata.dat — отдельно или со вторым файлом, который вы выберете. Остаётся папка с dump.cs, который открывается в редакторе, а при желании также script.json, il2cpp.h и DLL для Ghidra, IDA или dnSpy. Игры с зашифрованным списком классов прочитать нельзя."
+        },
+        "pt-BR": {
+          "description": "As classes, campos e métodos de um jogo feito com Unity (Il2Cpp), com o endereço de cada um. Mantenha pressionado o .apk, .xapk, .apks ou .apkm e ele encontra o que precisa, também em apps divididos; ou um libil2cpp.so ou global-metadata.dat, sozinho ou com o outro que você escolher. Deixa uma pasta com dump.cs, que abre no editor, e se quiser também script.json, il2cpp.h e as DLLs para Ghidra, IDA ou dnSpy. Jogos com a lista de classes criptografada não podem ser lidos."
+        },
+        "id": {
+          "description": "Kelas, field, dan metode gim buatan Unity (Il2Cpp), lengkap dengan alamatnya. Tekan lama .apk, .xapk, .apks, atau .apkm dan plugin menemukan yang dibutuhkan, juga di aplikasi terpisah; atau libil2cpp.so atau global-metadata.dat, sendiri atau dengan pasangannya yang Anda pilih. Hasilnya folder berisi dump.cs yang terbuka di editor, dan bila mau juga script.json, il2cpp.h, serta DLL untuk Ghidra, IDA, atau dnSpy. Gim dengan daftar kelas terenkripsi tidak dapat dibaca."
+        },
+        "vi": {
+          "description": "Các lớp, trường và phương thức của trò chơi làm bằng Unity (Il2Cpp), kèm địa chỉ của từng mục. Nhấn giữ tệp .apk, .xapk, .apks hoặc .apkm, plugin tự tìm phần cần thiết, cả trong ứng dụng bị chia nhỏ; hoặc libil2cpp.so hay global-metadata.dat, một mình hoặc cùng tệp còn lại do bạn chọn. Kết quả là thư mục có dump.cs mở trong trình soạn thảo, và nếu muốn thêm script.json, il2cpp.h cùng các DLL cho Ghidra, IDA hoặc dnSpy. Không thể đọc trò chơi có danh sách lớp bị mã hóa."
+        }
+      },
+      "credit": {
+        "name": "il2cpp-dumper-rs",
+        "author": "rodroidmods",
+        "url": "https://github.com/rodroidmods/il2cpp-dumper-rs",
+        "license": "GPL-3.0"
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 7154940,
+          "installedBytes": 10791001
+        },
+        "x86_64": {
+          "downloadBytes": 7523749,
+          "installedBytes": 12155902
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.java-tools",
+      "name": "Java tools",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Converts JAR to DEX and DEX to JAR, and shows the Java code of .class files and apps. With Google's D8, dex2jar and CFR. OpenManager downloads it the first time it is needed, and then it works without a connection. Android 7 or later; JAR to DEX, Android 8.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/java-tools-1.0.0.omplugin",
+      "sha256": "bf4d92f28e33c132b1a795b945b15ea0636bf7ebce2e8ce3c06f11600958a451",
+      "sizeBytes": 3564542,
+      "permissions": [],
+      "tags": [
+        "plugin",
+        "java-tools"
+      ],
+      "category": "Reverse engineering",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/java-tools/icon.png?v=decd0864",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/java-tools/screenshots/java-1-menu.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/java-tools/screenshots/java-2-dex2jar.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/java-tools/screenshots/java-3-class.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Convierte JAR a DEX y DEX a JAR, y muestra el código Java de los archivos .class y de las apps. Con D8 de Google, dex2jar y CFR. OpenManager lo descarga la primera vez que hace falta y después funciona sin conexión. Android 7 o posterior; JAR a DEX, Android 8."
+        },
+        "zh-CN": {
+          "description": "将 JAR 转换为 DEX、DEX 转换为 JAR，并显示 .class 文件和应用的 Java 代码。内含 Google 的 D8、dex2jar 和 CFR。OpenManager 会在首次需要时下载，之后无需联网即可使用。需要 Android 7 或更高版本；JAR 转 DEX 需要 Android 8。"
+        },
+        "ru": {
+          "description": "Преобразует JAR в DEX и DEX в JAR и показывает код Java файлов .class и приложений. С D8 от Google, dex2jar и CFR. OpenManager загружает его, когда он понадобится впервые, а затем он работает без подключения. Android 7 или новее; для JAR в DEX — Android 8."
+        },
+        "pt-BR": {
+          "description": "Converte JAR em DEX e DEX em JAR, e mostra o código Java dos arquivos .class e dos apps. Com o D8 do Google, dex2jar e CFR. O OpenManager o baixa na primeira vez que for necessário e depois funciona sem conexão. Android 7 ou posterior; JAR para DEX, Android 8."
+        },
+        "id": {
+          "description": "Mengubah JAR ke DEX dan DEX ke JAR, serta menampilkan kode Java dari file .class dan aplikasi. Dengan D8 dari Google, dex2jar, dan CFR. OpenManager mengunduhnya saat pertama kali diperlukan, lalu berfungsi tanpa koneksi. Android 7 atau yang lebih baru; JAR ke DEX, Android 8."
+        },
+        "vi": {
+          "description": "Chuyển JAR sang DEX và DEX sang JAR, đồng thời hiển thị mã Java của tệp .class và ứng dụng. Gồm D8 của Google, dex2jar và CFR. OpenManager tải xuống khi cần lần đầu, sau đó dùng được khi không có mạng. Android 7 trở lên; JAR sang DEX cần Android 8."
+        }
+      },
+      "minVersionCode": 259
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.key-attestation",
+      "name": "Key Attestation Checker",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Shows what the security chip of the phone says of it: whether the bootloader is locked, the level of its keys (TEE, StrongBox or only software), the system, patches and state of Verified Boot, and the chain of certificates up to Google's root. It also says whether its keybox is in the list of revoked ones that it brings. Everything is done on the phone, without a connection, and the result can be copied or saved. Android 7 or later.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/key-attestation-1.0.0.omplugin",
+      "sha256": "558c63056e7990d3699fa4a2c5773fe90c8832a5d3b291a8d913011eddc60aea",
+      "sizeBytes": 95754,
+      "permissions": [],
+      "tags": [
+        "plugin",
+        "key-attestation"
+      ],
+      "category": "Reverse engineering",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/key-attestation/icon.png?v=90948d37",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/key-attestation/screenshots/attestation-1-result.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/key-attestation/screenshots/attestation-2-chain.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Muestra lo que dice de sí mismo el chip de seguridad del teléfono: si el bootloader está bloqueado, el nivel de sus claves (TEE, StrongBox o solo software), el sistema, los parches y el estado de Verified Boot, y la cadena de certificados hasta la raíz de Google. También dice si su keybox está en la lista de revocados que trae. Todo se hace en el teléfono, sin conexión, y el resultado se puede copiar o guardar. Android 7 o posterior."
+        },
+        "zh-CN": {
+          "description": "显示手机安全芯片对自身的证明：Bootloader 是否锁定、密钥级别（TEE、StrongBox 或仅软件）、系统、补丁和 Verified Boot 状态，以及直至 Google 根证书的证书链。还会检查其 keybox 是否在内置的吊销列表中。一切都在手机上离线完成，结果可复制或保存。需要 Android 7 或更高版本。"
+        },
+        "ru": {
+          "description": "Показывает, что сообщает о себе чип безопасности телефона: заблокирован ли загрузчик, уровень ключей (TEE, StrongBox или только программный), систему, исправления и состояние Verified Boot, а также цепочку сертификатов до корня Google. Проверяет и наличие keybox в прилагаемом списке отозванных. Всё выполняется на телефоне без подключения, результат можно скопировать или сохранить. Android 7 или новее."
+        },
+        "pt-BR": {
+          "description": "Mostra o que o chip de segurança do telefone diz dele: se o bootloader está bloqueado, o nível das chaves (TEE, StrongBox ou só software), o sistema, os patches e o estado do Verified Boot, e a cadeia de certificados até a raiz do Google. Também diz se o keybox está na lista de revogados que traz. Tudo é feito no telefone, sem conexão, e o resultado pode ser copiado ou salvo. Android 7 ou posterior."
+        },
+        "id": {
+          "description": "Menampilkan apa yang dinyatakan chip keamanan ponsel: apakah bootloader terkunci, tingkat kuncinya (TEE, StrongBox, atau hanya perangkat lunak), sistem, patch, dan status Verified Boot, serta rantai sertifikat sampai root Google. Juga memeriksa apakah keybox-nya ada di daftar pencabutan bawaan. Semuanya dilakukan di ponsel tanpa koneksi, dan hasilnya dapat disalin atau disimpan. Android 7 atau yang lebih baru."
+        },
+        "vi": {
+          "description": "Cho biết chip bảo mật xác nhận gì về điện thoại: bootloader có khóa không, mức của khóa (TEE, StrongBox hay chỉ phần mềm), hệ thống, bản vá và trạng thái Verified Boot, cùng chuỗi chứng chỉ đến gốc của Google. Cũng kiểm tra keybox có nằm trong danh sách thu hồi đi kèm không. Mọi thứ được thực hiện trên điện thoại, không cần mạng, và có thể sao chép hoặc lưu kết quả. Android 7 trở lên."
+        }
+      },
+      "minVersionCode": 259
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.linux-alpine",
+      "name": "Linux (Alpine)",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "A real, tiny Linux in the terminal: bash, git, ssh, nano and the GNU tools (coreutils, grep, sed, awk, find, tar...), ready for your scripts. Install thousands more programs with apk: nodejs, python3, go, make, clang... Long press a folder to open Linux there, or a .sh file to run it with bash. No root and no Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/linux-alpine-1.0.0.omplugin",
+      "sha256": "8fdd5cb21a1f3dc99ed5a4f4a78bc080b24f042a20ea633479e7f938ce2b2828",
+      "sizeBytes": 5584,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "linux-alpine"
+      ],
+      "category": "Scripting",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/linux-alpine/icon.png?v=f91715c8",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/linux-alpine/screenshots/linux-1-git.png"
+      ],
+      "settings": [
+        {
+          "key": "start_dir",
+          "title": "Folder",
+          "type": "folder",
+          "defaultValue": "",
+          "description": "Where it opens. Empty: the folder open in the active panel."
+        },
+        {
+          "key": "packages",
+          "title": "More programs",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Alpine packages to install too, separated by spaces: nodejs npm python3 make",
+          "reinstall": true
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Un Linux de verdad y diminuto en la terminal: bash, git, ssh, nano y las herramientas GNU (coreutils, grep, sed, awk, find, tar...), listo para tus scripts. Instala miles de programas más con apk: nodejs, python3, go, make, clang... Mantén pulsada una carpeta para abrir Linux en ella, o un archivo .sh para ejecutarlo con bash. Sin root y sin Termux."
+        },
+        "zh-CN": {
+          "description": "终端里的真正的小型 Linux：bash、git、ssh、nano 以及 GNU 工具（coreutils、grep、sed、awk、find、tar 等），可直接运行您的脚本。用 apk 还能安装数千个程序：nodejs、python3、go、make、clang 等。长按文件夹可在其中打开 Linux，长按 .sh 文件可用 bash 运行。无需 root，无需 Termux。"
+        },
+        "ru": {
+          "description": "Настоящий крошечный Linux в терминале: bash, git, ssh, nano и утилиты GNU (coreutils, grep, sed, awk, find, tar и другие), готовый для ваших скриптов. Через apk можно установить тысячи других программ: nodejs, python3, go, make, clang... Удерживайте папку, чтобы открыть в ней Linux, или файл .sh, чтобы запустить его в bash. Без root и Termux."
+        },
+        "pt-BR": {
+          "description": "Um Linux de verdade e minúsculo no terminal: bash, git, ssh, nano e as ferramentas GNU (coreutils, grep, sed, awk, find, tar...), pronto para os seus scripts. Instale milhares de outros programas com apk: nodejs, python3, go, make, clang... Mantenha uma pasta pressionada para abrir o Linux nela, ou um arquivo .sh para executá-lo com bash. Sem root e sem Termux."
+        },
+        "id": {
+          "description": "Linux sungguhan yang mungil di terminal: bash, git, ssh, nano, dan alat GNU (coreutils, grep, sed, awk, find, tar...), siap untuk skrip Anda. Pasang ribuan program lain dengan apk: nodejs, python3, go, make, clang... Tekan lama folder untuk membuka Linux di sana, atau file .sh untuk menjalankannya dengan bash. Tanpa root dan tanpa Termux."
+        },
+        "vi": {
+          "description": "Linux thật, nhỏ gọn trong terminal: bash, git, ssh, nano và các công cụ GNU (coreutils, grep, sed, awk, find, tar...), sẵn sàng cho script của bạn. Cài thêm hàng nghìn chương trình bằng apk: nodejs, python3, go, make, clang... Nhấn giữ một thư mục để mở Linux tại đó, hoặc tệp .sh để chạy bằng bash. Không cần root hay Termux."
+        }
+      },
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 8763948,
+          "installedBytes": 15925215
+        },
+        "x86_64": {
+          "downloadBytes": 8731141,
+          "installedBytes": 11352669
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.linux-ubuntu",
+      "name": "Linux (Ubuntu)",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Ubuntu 26.04 LTS in the terminal, in its smallest official form: about 100 MB, with the real apt. Install what you need with apt install: git, python3, nodejs, gcc... It only sees its own folder, OM2/ubuntu-plugin, unless you let it use all your storage. No root and no Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/linux-ubuntu-1.0.0.omplugin",
+      "sha256": "81fdd425bcf10f521079566802e3d049fc82cb4e7f9a0565827c5f434667d028",
+      "sizeBytes": 8215,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "linux-ubuntu"
+      ],
+      "category": "Scripting",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/linux-ubuntu/icon.png?v=5509be09",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/linux-ubuntu/screenshots/ubuntu-1-git.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/linux-ubuntu/screenshots/ubuntu-2-folder.png"
+      ],
+      "settings": [
+        {
+          "key": "all_storage",
+          "title": "Use all my storage",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "Off: it only sees its folder in OM2, and not your photos or the rest of your files."
+        },
+        {
+          "key": "packages",
+          "title": "More programs",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Ubuntu packages to install too, separated by spaces: git python3 nodejs npm",
+          "reinstall": true
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Ubuntu 26.04 LTS en la terminal, en su forma oficial más pequeña: unos 100 MB, con el apt de verdad. Instala lo que necesites con apt install: git, python3, nodejs, gcc... Solo ve su propia carpeta, OM2/ubuntu-plugin, salvo que le permitas usar todo tu almacenamiento. Sin root y sin Termux."
+        },
+        "zh-CN": {
+          "description": "终端里的 Ubuntu 26.04 LTS，官方最小版本：约 100 MB，带真正的 apt。用 apt install 安装所需程序：git、python3、nodejs、gcc 等。它只能看到自己的文件夹 OM2/ubuntu-plugin，除非您允许它使用全部存储空间。无需 root，无需 Termux。"
+        },
+        "ru": {
+          "description": "Ubuntu 26.04 LTS в терминале, в самом маленьком официальном варианте: около 100 МБ, с настоящим apt. Устанавливайте нужное через apt install: git, python3, nodejs, gcc... Видит только свою папку OM2/ubuntu-plugin, если вы не разрешите доступ ко всему хранилищу. Без root и Termux."
+        },
+        "pt-BR": {
+          "description": "Ubuntu 26.04 LTS no terminal, na menor forma oficial: cerca de 100 MB, com o apt de verdade. Instale o que precisar com apt install: git, python3, nodejs, gcc... Ele só vê a própria pasta, OM2/ubuntu-plugin, a menos que você permita usar todo o armazenamento. Sem root e sem Termux."
+        },
+        "id": {
+          "description": "Ubuntu 26.04 LTS di terminal, dalam bentuk resmi terkecil: sekitar 100 MB, dengan apt yang asli. Pasang yang Anda perlukan dengan apt install: git, python3, nodejs, gcc... Hanya melihat foldernya sendiri, OM2/ubuntu-plugin, kecuali Anda mengizinkannya memakai seluruh penyimpanan. Tanpa root dan tanpa Termux."
+        },
+        "vi": {
+          "description": "Ubuntu 26.04 LTS trong terminal, ở dạng chính thức nhỏ nhất: khoảng 100 MB, với apt thật. Cài những gì bạn cần bằng apt install: git, python3, nodejs, gcc... Nó chỉ thấy thư mục riêng OM2/ubuntu-plugin, trừ khi bạn cho phép dùng toàn bộ bộ nhớ. Không cần root hay Termux."
+        }
+      },
+      "minVersionCode": 256,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "system",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 35092106,
+          "installedBytes": 110784659
+        },
+        "x86_64": {
+          "downloadBytes": 34931253,
+          "installedBytes": 90200836
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.lua",
+      "name": "Lua 5.4",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Runs .lua scripts on the phone with the official Lua 5.4, which takes up less than 1 MB. Long press a script to run it, with arguments if it needs them, or open the console in any folder. It brings lfs for files and folders, cjson for JSON and lpeg for text, and its settings are in Settings → Plugins. In the terminal, lua and luac.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/lua-1.0.0.omplugin",
+      "sha256": "47afc9be96ca5dd1838f6d52f1b7af64e9b3d1bd30bfb8cfd27016c685caf739",
+      "sizeBytes": 13682,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "lua"
+      ],
+      "category": "Scripting",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/lua/icon.png?v=7321d929",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/lua/screenshots/lua-1-menu.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/lua/screenshots/lua-2-output.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/lua/screenshots/lua-3-console.png"
+      ],
+      "settings": [
+        {
+          "key": "arguments",
+          "title": "Arguments of the scripts",
+          "type": "string",
+          "defaultValue": "",
+          "description": "The ones that every script gets when it is run without asking for others."
+        },
+        {
+          "key": "console",
+          "title": "Stay in the console at the end",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "With what the script left in memory, to go on by hand."
+        },
+        {
+          "key": "warnings",
+          "title": "Show Lua's warnings (-W)",
+          "type": "bool",
+          "defaultValue": "false"
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Ejecuta scripts .lua en el teléfono con el Lua 5.4 oficial, que ocupa menos de 1 MB. Mantén pulsado un script para ejecutarlo, con argumentos si los necesita, o abre la consola en cualquier carpeta. Trae lfs para archivos y carpetas, cjson para JSON y lpeg para texto, y su configuración está en Ajustes → Plugins. En la terminal, lua y luac."
+        },
+        "zh-CN": {
+          "description": "使用官方 Lua 5.4 在手机上运行 .lua 脚本，占用不到 1 MB。长按脚本即可运行，可附带参数，也可在任意文件夹打开控制台。自带用于文件和文件夹的 lfs、用于 JSON 的 cjson 和用于文本的 lpeg，设置位于 设置 → 插件。终端中可使用 lua 和 luac。"
+        },
+        "ru": {
+          "description": "Запускает скрипты .lua на телефоне с официальным Lua 5.4, который занимает меньше 1 МБ. Удерживайте скрипт, чтобы запустить его, при необходимости с аргументами, или откройте консоль в любой папке. В комплекте lfs для файлов и папок, cjson для JSON и lpeg для текста; параметры — в Настройки → Плагины. В терминале — lua и luac."
+        },
+        "pt-BR": {
+          "description": "Executa scripts .lua no telefone com o Lua 5.4 oficial, que ocupa menos de 1 MB. Mantenha pressionado um script para executá-lo, com argumentos se precisar, ou abra o console em qualquer pasta. Traz lfs para arquivos e pastas, cjson para JSON e lpeg para texto, e suas configurações ficam em Configurações → Plugins. No terminal, lua e luac."
+        },
+        "id": {
+          "description": "Menjalankan skrip .lua di ponsel dengan Lua 5.4 resmi yang memakan kurang dari 1 MB. Tekan lama skrip untuk menjalankannya, dengan argumen bila perlu, atau buka konsol di folder mana pun. Dilengkapi lfs untuk file dan folder, cjson untuk JSON, dan lpeg untuk teks; setelannya ada di Setelan → Plugin. Di terminal, lua dan luac."
+        },
+        "vi": {
+          "description": "Chạy tập lệnh .lua trên điện thoại bằng Lua 5.4 chính thức, chiếm chưa đến 1 MB. Nhấn giữ tập lệnh để chạy, kèm đối số nếu cần, hoặc mở bảng điều khiển trong bất kỳ thư mục nào. Có sẵn lfs cho tệp và thư mục, cjson cho JSON và lpeg cho văn bản; cài đặt nằm ở Cài đặt → Plugin. Trong cửa sổ dòng lệnh: lua và luac."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "android",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 233580,
+          "installedBytes": 524272
+        },
+        "x86_64": {
+          "downloadBytes": 240935,
+          "installedBytes": 515696
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.netvex",
+      "name": "NetVex · Proxies",
+      "version": "1.0.3",
+      "author": "uamo11",
+      "description": "Checks which proxies of your list really work and how fast they are, with the engine of NetVex, by drag-team (open source). HTTP, HTTPS, SOCKS4 and SOCKS5, with its own screen: paste the list, choose a website and copy or save the good ones, the fastest first. Built from source for Android and locked: it only connects to your proxies and, through them, to that website. It gets neither files nor the terminal.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/netvex-1.0.3.omplugin",
+      "sha256": "c631c86a66b5720c24d61d98941bb8c2aff6358b1f468d07ab065d4e94293cc9",
+      "sizeBytes": 17887,
+      "permissions": [
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "netvex"
+      ],
+      "category": "Network",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/netvex/icon.png?v=5b8a5b62",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/netvex/screenshots/netvex-1-results.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/netvex/screenshots/netvex-2-start.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Comprueba qué proxies de tu lista funcionan de verdad y lo rápidos que son, con el motor de NetVex, de drag-team (código abierto). HTTP, HTTPS, SOCKS4 y SOCKS5, con su propia pantalla: pega la lista, elige una web y copia o guarda los buenos, el más rápido primero. Compilado desde el código para Android y encerrado: solo se conecta a tus proxies y, a través de ellos, a esa web. No recibe ni archivos ni la terminal."
+        },
+        "zh-CN": {
+          "description": "使用 drag-team 的 NetVex（开源）引擎检查列表中哪些代理真正可用以及速度如何。支持 HTTP、HTTPS、SOCKS4 和 SOCKS5，并有自己的界面：粘贴列表、选择网站，即可复制或保存可用代理，最快的排在最前。由源代码为 Android 编译并被隔离：只连接您的代理，并通过它们访问该网站，无法使用文件或终端。"
+        },
+        "ru": {
+          "description": "Проверяет, какие прокси из списка действительно работают и насколько они быстры, с помощью движка NetVex от drag-team (открытый код). HTTP, HTTPS, SOCKS4 и SOCKS5, свой экран: вставьте список, выберите сайт и скопируйте или сохраните рабочие, самые быстрые — первыми. Собран из исходного кода для Android и изолирован: подключается только к вашим прокси и через них к этому сайту. Не получает ни файлов, ни терминала."
+        },
+        "pt-BR": {
+          "description": "Verifica quais proxies da sua lista funcionam de verdade e a velocidade deles, com o motor do NetVex, de drag-team (código aberto). HTTP, HTTPS, SOCKS4 e SOCKS5, com tela própria: cole a lista, escolha um site e copie ou salve os bons, o mais rápido primeiro. Compilado do código-fonte para Android e isolado: só se conecta aos seus proxies e, por meio deles, a esse site. Não recebe arquivos nem o terminal."
+        },
+        "id": {
+          "description": "Memeriksa proxy mana di daftar Anda yang benar-benar berfungsi dan seberapa cepat, dengan mesin NetVex karya drag-team (sumber terbuka). HTTP, HTTPS, SOCKS4, dan SOCKS5, dengan layarnya sendiri: tempel daftar, pilih situs, lalu salin atau simpan yang bagus, yang tercepat lebih dulu. Dibuat dari kode sumber untuk Android dan terkunci: hanya terhubung ke proxy Anda dan, melalui proxy itu, ke situs tersebut. Tidak mendapat file maupun terminal."
+        },
+        "vi": {
+          "description": "Kiểm tra proxy nào trong danh sách thực sự hoạt động và nhanh đến đâu, bằng bộ máy của NetVex của drag-team (mã nguồn mở). HTTP, HTTPS, SOCKS4 và SOCKS5, có màn hình riêng: dán danh sách, chọn trang web rồi sao chép hoặc lưu các proxy tốt, nhanh nhất ở trên. Được biên dịch từ mã nguồn cho Android và bị khóa: chỉ kết nối tới proxy của bạn và qua đó tới trang web ấy. Không nhận tệp hay terminal."
+        }
+      },
+      "credit": {
+        "name": "NetVex",
+        "author": "drag-team",
+        "url": "https://github.com/drag-team/netvex-go",
+        "license": "Apache-2.0"
+      },
+      "minVersionCode": 244,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "android",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 2532170,
+          "installedBytes": 6553858
+        },
+        "x86_64": {
+          "downloadBytes": 2783418,
+          "installedBytes": 7077240
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.ocr",
+      "name": "Text from Images (OCR)",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Reads the text of photos, screenshots and scanned PDFs with Tesseract, on the phone: nothing is sent anywhere. Long press an image or a PDF to save its text in a .txt, or to make a PDF whose text can be searched and copied. It installs English and the language of the phone; more than 60 others can be added in its settings.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/ocr-1.0.0.omplugin",
+      "sha256": "395f0c14ad621eb946cf97ed119d38d7225a278e560509ac433a7ac923a6b240",
+      "sizeBytes": 11786,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "ocr"
+      ],
+      "category": "Documents",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ocr/icon.png?v=abca7fa2",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ocr/screenshots/ocr-1-menu.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ocr/screenshots/ocr-2-text.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/ocr/screenshots/ocr-3-pdf.png"
+      ],
+      "settings": [
+        {
+          "key": "languages",
+          "title": "Languages",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Codes separated by spaces: eng spa fra deu por rus chi_sim jpn kor ara… Empty: English and the language of the phone. Fewer languages read faster and better.",
+          "reinstall": true
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Lee el texto de fotos, capturas y PDF escaneados con Tesseract, en el teléfono: no se envía nada. Mantén pulsada una imagen o un PDF para guardar su texto en un .txt, o para crear un PDF cuyo texto se pueda buscar y copiar. Instala inglés y el idioma del teléfono; en sus ajustes se pueden añadir más de 60."
+        },
+        "zh-CN": {
+          "description": "使用 Tesseract 在手机上读取照片、截图和扫描 PDF 中的文字，不会上传任何内容。长按图片或 PDF，可将文字保存为 .txt，或生成可搜索、可复制文字的 PDF。默认安装英语和手机语言，可在设置中添加 60 多种语言。"
+        },
+        "ru": {
+          "description": "Читает текст с фотографий, снимков экрана и отсканированных PDF с помощью Tesseract прямо на телефоне: ничего никуда не отправляется. Удерживайте изображение или PDF, чтобы сохранить текст в .txt или создать PDF с поиском и копированием текста. Устанавливаются английский и язык телефона; в настройках можно добавить более 60 других."
+        },
+        "pt-BR": {
+          "description": "Lê o texto de fotos, capturas e PDFs digitalizados com o Tesseract, no telefone: nada é enviado. Mantenha pressionada uma imagem ou um PDF para salvar o texto em um .txt ou criar um PDF com texto pesquisável e copiável. Instala inglês e o idioma do telefone; mais de 60 outros podem ser adicionados nas configurações."
+        },
+        "id": {
+          "description": "Membaca teks dari foto, tangkapan layar, dan PDF hasil pindai dengan Tesseract, di ponsel: tidak ada yang dikirim. Tekan lama gambar atau PDF untuk menyimpan teksnya ke .txt, atau membuat PDF yang teksnya dapat dicari dan disalin. Memasang bahasa Inggris dan bahasa ponsel; lebih dari 60 lainnya dapat ditambahkan di setelannya."
+        },
+        "vi": {
+          "description": "Đọc chữ trong ảnh, ảnh chụp màn hình và PDF quét bằng Tesseract, ngay trên điện thoại: không gửi đi đâu cả. Nhấn giữ ảnh hoặc PDF để lưu chữ vào tệp .txt, hoặc tạo PDF có thể tìm kiếm và sao chép chữ. Cài sẵn tiếng Anh và ngôn ngữ của điện thoại; có thể thêm hơn 60 ngôn ngữ khác trong cài đặt."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 45116346,
+          "installedBytes": 104252376
+        },
+        "x86_64": {
+          "downloadBytes": 45712513,
+          "installedBytes": 99350911
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.opencode",
+      "name": "OpenCode",
+      "version": "1.0.1",
+      "author": "uamo11",
+      "description": "The open source AI coding agent, right in the terminal of OpenManager: it reads, writes and runs the code of the folder you choose. Free models included (DeepSeek among them), no account or key needed; you can also connect your own provider with /connect. No root and no Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/opencode-1.0.1.omplugin",
+      "sha256": "e4eda0d52ed77f58b029f3509601b37199f4e4bfee05af485fd44f94ef2465bf",
+      "sizeBytes": 3368,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "opencode"
+      ],
+      "category": "AI",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/opencode/icon.png?v=8ff554e6",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/opencode/screenshots/opencode-2-chat.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/opencode/screenshots/opencode-1-folder.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/opencode/screenshots/opencode-3-models.png"
+      ],
+      "settings": [
+        {
+          "key": "start_dir",
+          "title": "Folder",
+          "type": "folder",
+          "defaultValue": "",
+          "description": "Where it opens. Empty: the folder open in the active panel."
+        },
+        {
+          "key": "model",
+          "title": "Model",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Empty: the one the program chooses.",
+          "optionsCommand": "opencode models --standalone"
+        },
+        {
+          "key": "continue_last",
+          "title": "Continue the last session",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "Opens the last conversation instead of a new one."
+        },
+        {
+          "key": "auto_approve",
+          "title": "Do not ask before each action",
+          "type": "bool",
+          "defaultValue": "false",
+          "description": "It can change and delete files of this phone on its own."
+        },
+        {
+          "key": "extra_args",
+          "title": "Extra options",
+          "type": "string",
+          "defaultValue": "",
+          "description": "Added to the command, as in a terminal."
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "El agente de programación con IA de código abierto, en la terminal de OpenManager: lee, escribe y ejecuta el código de la carpeta que elijas. Incluye modelos gratis (DeepSeek entre ellos), sin cuenta ni clave; también puedes conectar tu proveedor con /connect. Sin root y sin Termux."
+        },
+        "zh-CN": {
+          "description": "开源 AI 编程助手，直接在 OpenManager 终端中运行：读取、编写并执行所选文件夹中的代码。自带免费模型（包括 DeepSeek），无需账号或密钥；也可用 /connect 连接自己的服务商。无需 root，无需 Termux。"
+        },
+        "ru": {
+          "description": "ИИ-агент для программирования с открытым кодом прямо в терминале OpenManager: читает, пишет и запускает код выбранной папки. Бесплатные модели (в том числе DeepSeek) без аккаунта и ключа; свой провайдер подключается через /connect. Без root и Termux."
+        },
+        "pt-BR": {
+          "description": "O agente de programação com IA de código aberto, no terminal do OpenManager: lê, escreve e executa o código da pasta que você escolher. Inclui modelos grátis (DeepSeek entre eles), sem conta nem chave; você também pode conectar seu provedor com /connect. Sem root e sem Termux."
+        },
+        "id": {
+          "description": "Agen pemrograman AI sumber terbuka di terminal OpenManager: membaca, menulis, dan menjalankan kode di folder pilihan Anda. Termasuk model gratis (salah satunya DeepSeek), tanpa akun atau kunci; penyedia Anda sendiri bisa dihubungkan dengan /connect. Tanpa root dan tanpa Termux."
+        },
+        "vi": {
+          "description": "Trợ lý lập trình AI mã nguồn mở ngay trong terminal của OpenManager: đọc, viết và chạy mã trong thư mục bạn chọn. Có sẵn mô hình miễn phí (gồm DeepSeek), không cần tài khoản hay khóa; cũng có thể kết nối nhà cung cấp riêng bằng /connect. Không cần root hay Termux."
+        }
+      },
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 132964744,
+          "installedBytes": 270587124
+        },
+        "x86_64": {
+          "downloadBytes": 135895180,
+          "installedBytes": 278478967
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.pip-uv",
+      "name": "Pip (uv)",
+      "version": "1.0.1",
+      "author": "uamo11",
+      "description": "Real Python with pip on your phone, powered by uv, the very fast package manager written in Rust. Install numpy, requests or pillow from its settings, or with pip and uv in the terminal. The Python Runner plugin uses this Python on its own as soon as it is installed. No root and no Termux.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/pip-uv-1.0.1.omplugin",
+      "sha256": "1f5d78e3055bf653a5bb4c7328a27016250d29bcaf170ddbccafa312ed659b44",
+      "sizeBytes": 7806,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "pip-uv"
+      ],
+      "category": "Scripting",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/pip-uv/icon.png?v=3904cf30",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/pip-uv/screenshots/pip-1-packages.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/pip-uv/screenshots/pip-2-run.png"
+      ],
+      "settings": [
+        {
+          "key": "python",
+          "title": "Python",
+          "type": "select",
+          "defaultValue": "3.14",
+          "options": [
+            "3.14",
+            "3.13",
+            "3.12"
+          ],
+          "description": "Your packages are installed again when you change it.",
+          "reinstall": true
+        }
+      ],
+      "translations": {
+        "es": {
+          "description": "Python de verdad con pip en tu teléfono, con uv, el gestor de paquetes rapidísimo escrito en Rust. Instala numpy, requests o pillow desde sus ajustes, o con pip y uv en la terminal. El plugin Python Runner usa este Python por sí solo en cuanto está instalado. Sin root y sin Termux."
+        },
+        "zh-CN": {
+          "description": "在手机上使用真正的 Python 和 pip，由 Rust 编写的极速包管理器 uv 驱动。可在设置中安装 numpy、requests 或 pillow，也可在终端使用 pip 和 uv。安装后，Python Runner 插件会自动使用此 Python。无需 root，无需 Termux。"
+        },
+        "ru": {
+          "description": "Настоящий Python с pip на телефоне на базе uv — очень быстрого менеджера пакетов на Rust. Устанавливайте numpy, requests или pillow в настройках или командами pip и uv в терминале. Плагин Python Runner сам использует этот Python после установки. Без root и Termux."
+        },
+        "pt-BR": {
+          "description": "Python de verdade com pip no seu celular, com uv, o gerenciador de pacotes muito rápido escrito em Rust. Instale numpy, requests ou pillow nas configurações, ou com pip e uv no terminal. O plugin Python Runner usa este Python sozinho assim que ele é instalado. Sem root e sem Termux."
+        },
+        "id": {
+          "description": "Python sungguhan dengan pip di ponsel Anda, ditenagai uv, pengelola paket super cepat yang ditulis dengan Rust. Pasang numpy, requests, atau pillow dari setelannya, atau dengan pip dan uv di terminal. Plugin Python Runner otomatis memakai Python ini setelah terpasang. Tanpa root dan tanpa Termux."
+        },
+        "vi": {
+          "description": "Python thật với pip trên điện thoại, dùng uv, trình quản lý gói cực nhanh viết bằng Rust. Cài numpy, requests hay pillow từ phần cài đặt, hoặc bằng pip và uv trong terminal. Plugin Python Runner tự dùng Python này ngay khi được cài. Không cần root hay Termux."
+        }
+      },
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 46857517,
+          "installedBytes": 123703149
+        },
+        "x86_64": {
+          "downloadBytes": 48086760,
+          "installedBytes": 131955475
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.voices",
+      "name": "Offline Voices",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Natural voices that read aloud without a connection. Download only the ones you want, in more than 30 languages, listen to them and use them in every app that speaks: in Android's settings choose OpenManager as the preferred text-to-speech engine. They are the voices of Piper with the engine sherpa-onnx, both open source. The text is never sent anywhere.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/voices-1.0.0.omplugin",
+      "sha256": "72c4e059081924be577739ff6c1818df3beabc90a90cab04b6539afa06d225a2",
+      "sizeBytes": 6954,
+      "permissions": [
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "voices"
+      ],
+      "category": "Accessibility",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/voices/icon.png?v=36bbe172",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/voices/screenshots/voices-1-list.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/voices/screenshots/voices-2-installed.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Voces naturales que leen en voz alta sin conexión. Descarga solo las que quieras, en más de 30 idiomas, escúchalas y úsalas en todas las apps que hablan: en los ajustes de Android elige OpenManager como motor de texto a voz preferido. Son las voces de Piper con el motor sherpa-onnx, ambos de código abierto. El texto nunca se envía a ningún sitio."
+        },
+        "zh-CN": {
+          "description": "无需联网即可朗读的自然语音。支持 30 多种语言，只需下载想要的语音，试听并在所有会朗读的应用中使用：在 Android 设置中将 OpenManager 选为首选文字转语音引擎。语音来自 Piper，引擎为 sherpa-onnx，均为开源。文本绝不会被发送。"
+        },
+        "ru": {
+          "description": "Естественные голоса, которые читают вслух без подключения. Загружайте только нужные, более чем на 30 языках, слушайте и используйте во всех говорящих приложениях: в настройках Android выберите OpenManager как предпочитаемый синтезатор речи. Это голоса Piper с движком sherpa-onnx, оба с открытым кодом. Текст никуда не отправляется."
+        },
+        "pt-BR": {
+          "description": "Vozes naturais que leem em voz alta sem conexão. Baixe só as que quiser, em mais de 30 idiomas, ouça-as e use-as em todos os apps que falam: nas configurações do Android, escolha o OpenManager como mecanismo de texto para fala preferido. São as vozes do Piper com o motor sherpa-onnx, ambos de código aberto. O texto nunca é enviado a lugar nenhum."
+        },
+        "id": {
+          "description": "Suara alami yang membaca nyaring tanpa koneksi. Unduh hanya yang Anda inginkan, dalam lebih dari 30 bahasa, dengarkan, dan pakai di semua aplikasi yang berbicara: di setelan Android pilih OpenManager sebagai mesin text-to-speech pilihan. Suaranya dari Piper dengan mesin sherpa-onnx, keduanya sumber terbuka. Teks tidak pernah dikirim ke mana pun."
+        },
+        "vi": {
+          "description": "Giọng đọc tự nhiên không cần mạng. Chỉ tải những giọng bạn muốn, hơn 30 ngôn ngữ, nghe thử và dùng trong mọi ứng dụng biết nói: trong cài đặt Android, chọn OpenManager làm công cụ chuyển văn bản thành giọng nói ưu tiên. Đây là giọng của Piper với bộ máy sherpa-onnx, đều là mã nguồn mở. Văn bản không bao giờ được gửi đi."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "android",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 18876431,
+          "installedBytes": 45041874
+        },
+        "x86_64": {
+          "downloadBytes": 20046067,
+          "installedBytes": 48802866
+        }
+      }
+    },
+    {
+      "format": "omplugin",
+      "id": "org.openmanager.yt-dlp",
+      "name": "yt-dlp · Video Downloads",
+      "version": "1.0.0",
+      "author": "uamo11",
+      "description": "Downloads videos and music from more than a thousand websites with yt-dlp. Copy the link, long press the folder where you want it and choose the quality, or only the sound in MP3 or M4A; also whole lists and subtitles. It keeps itself up to date, because websites change often. Download only what is yours or what you have permission for. The yt-dlp command stays in the terminal too.",
+      "downloadUrl": "https://fastly.jsdelivr.net/gh/76276560/om-plugins@main/dist/yt-dlp-1.0.0.omplugin",
+      "sha256": "5d2e3fde7bcf41724d41797330a20fc3f61089b9ae5257d53983c5203e3e8c5c",
+      "sizeBytes": 9659,
+      "permissions": [
+        "terminal.exec",
+        "file.read",
+        "network.https"
+      ],
+      "tags": [
+        "plugin",
+        "yt-dlp"
+      ],
+      "category": "Media",
+      "iconUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/yt-dlp/icon.png?v=377ef907",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/uamo11/OpenManager-Plugins/main/plugins/yt-dlp/screenshots/yt-dlp-1-options.png"
+      ],
+      "translations": {
+        "es": {
+          "description": "Descarga vídeos y música de más de mil webs con yt-dlp. Copia el enlace, mantén pulsada la carpeta donde lo quieres y elige la calidad, o solo el sonido en MP3 o M4A; también listas enteras y subtítulos. Se actualiza solo, porque las webs cambian a menudo. Descarga solo lo que sea tuyo o para lo que tengas permiso. El comando yt-dlp queda también en la terminal."
+        },
+        "zh-CN": {
+          "description": "使用 yt-dlp 从一千多个网站下载视频和音乐。复制链接，长按要保存的文件夹并选择画质，或仅下载 MP3、M4A 音频；也支持整个播放列表和字幕。由于网站经常变化，它会自动更新。请仅下载属于您或已获许可的内容。终端中也可使用 yt-dlp 命令。"
+        },
+        "ru": {
+          "description": "Загружает видео и музыку с более чем тысячи сайтов с помощью yt-dlp. Скопируйте ссылку, удерживайте нужную папку и выберите качество или только звук в MP3 или M4A; также целые списки и субтитры. Обновляется сам, потому что сайты часто меняются. Загружайте только своё или то, на что у вас есть разрешение. Команда yt-dlp доступна и в терминале."
+        },
+        "pt-BR": {
+          "description": "Baixa vídeos e músicas de mais de mil sites com o yt-dlp. Copie o link, mantenha pressionada a pasta onde o quer e escolha a qualidade, ou só o som em MP3 ou M4A; também listas inteiras e legendas. Atualiza-se sozinho, porque os sites mudam com frequência. Baixe apenas o que é seu ou o que tem permissão para baixar. O comando yt-dlp também fica no terminal."
+        },
+        "id": {
+          "description": "Mengunduh video dan musik dari lebih dari seribu situs dengan yt-dlp. Salin tautannya, tekan lama folder tujuan, lalu pilih kualitas, atau hanya audio dalam MP3 atau M4A; juga seluruh daftar putar dan subtitel. Memperbarui diri sendiri karena situs sering berubah. Unduh hanya milik Anda atau yang Anda punya izinnya. Perintah yt-dlp juga tersedia di terminal."
+        },
+        "vi": {
+          "description": "Tải video và nhạc từ hơn một nghìn trang web bằng yt-dlp. Sao chép liên kết, nhấn giữ thư mục muốn lưu rồi chọn chất lượng, hoặc chỉ lấy âm thanh MP3 hay M4A; cả danh sách phát và phụ đề. Tự cập nhật vì các trang web hay thay đổi. Chỉ tải nội dung của bạn hoặc bạn được phép tải. Lệnh yt-dlp cũng có trong terminal."
+        }
+      },
+      "minVersionCode": 259,
+      "abis": [
+        "arm64-v8a",
+        "x86_64"
+      ],
+      "runtime": "linux",
+      "programSizes": {
+        "arm64-v8a": {
+          "downloadBytes": 70586733,
+          "installedBytes": 160315360
+        },
+        "x86_64": {
+          "downloadBytes": 74388663,
+          "installedBytes": 181695396
+        }
+      }
+    }
+  ]
+}
